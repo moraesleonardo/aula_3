@@ -236,14 +236,3 @@ https://www.w3schools.com/python/
 """
 
 """Solução do aluno"""
-
-print("Bem-vindo à calculadora de rachar pizza!")
-
-preco_total = float(input("Qual foi o preço total do pedido de pizza? "))
-porcentagem_entrega = int(input("Qual porcentagem extra você gostaria de adicionar para a entrega? "))
-numero_pessoas = int(input("Quantas pessoas vão dividir a conta? "))
-
-preco_com_entrega = preco_total + (preco_total * porcentagem_entrega / 100)
-valor_por_pessoa = preco_com_entrega / numero_pessoas
-
-print(f"Cada pessoa deve pagar: {valor_por_pessoa:.2f}")
